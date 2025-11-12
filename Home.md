@@ -1,4 +1,4 @@
-Welcome to the AudioPlayer wiki!
+Welcome to the NoisePlayer wiki!
 
 # How to prepare a release
 
