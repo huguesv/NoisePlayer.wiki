@@ -4,7 +4,7 @@ Welcome to the NoisePlayer wiki!
 
 ## Update the version in source code
 
-1. Update `FileVersion` and `Version` properties in [src/Directory.Build.props](https://github.com/huguesv/NoisePlayer/blob/main/src/Directory.Build.props).
+1. Update `FileVersion`, `Version` and `ApplicationVersion` properties in [src/Directory.Build.props](https://github.com/huguesv/NoisePlayer/blob/main/src/Directory.Build.props).
 
 ## Create the release
 
